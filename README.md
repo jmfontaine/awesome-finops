@@ -58,6 +58,8 @@
 - [CloudCheckr](https://www.cloudhealthtech.com/)
 - [CloudHealth](https://www.cloudhealthtech.com/)
 - [Densify](https://www.densify.com/)
+- [TokenMargin.dev](https://tokenmargin.dev) - Live LLM API pricing matrix, prompt caching & batch discount simulator, and AI SaaS gross margin stress-tester across 470+ models.
+
 
 ## Job Postings
 

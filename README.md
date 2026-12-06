@@ -52,8 +52,8 @@
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
 
+- [Compare Cloud Costs MCP Server](https://github.com/rodrigo-orzari/ccc-mcp-server) - MCP server for cross-provider cloud pricing — compare prices, search AI models, estimate workload architecture costs, and check datacenter compliance across 33 cloud providers.
 ### Commercial Tools
-
 - [Cloudability](https://www.cloudability.com/)
 - [CloudCheckr](https://www.cloudhealthtech.com/)
 - [CloudHealth](https://www.cloudhealthtech.com/)

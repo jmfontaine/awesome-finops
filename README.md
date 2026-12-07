@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [Compute & Zero-Egress Arbitrage Clearinghouse](https://github.com/pjrpjr/compute-token-egress-empire) - Pure Python FinOps toolkit and MCP server for AWS/GCP/Azure-to-Cloudflare R2 egress Terraform patches, RFC-3161 SLA claims, and exact-Fraction compute cost ledgers.
 
 ### Commercial Tools
 

@@ -51,7 +51,8 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
-
+- [FinOps Calculators](https://github.com/Deepgarg1/finops-calculators) - Zero-dependency TypeScript calculation engines for cloud storage egress, LLM inference, observability FinOps, and SaaS CAC payback.
+  
 ### Commercial Tools
 
 - [Cloudability](https://www.cloudability.com/)

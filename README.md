@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [finopsradar-lite](https://github.com/HiGrp/finopsradar-lite) - Read-only SQL checks that find common Databricks cost leaks from system tables.
 
 ### Commercial Tools
 

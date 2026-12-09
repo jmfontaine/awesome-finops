@@ -16,6 +16,7 @@
 - [Tools](#tools)
   - [Open Source Tools](#open-source-tools)
   - [Commercial Tools](#commercial-tools)
+  - [Price Data](#price-data)
 - [Job Postings](#job-postings)
 
 ## Communities
@@ -58,6 +59,10 @@
 - [CloudCheckr](https://www.cloudhealthtech.com/)
 - [CloudHealth](https://www.cloudhealthtech.com/)
 - [Densify](https://www.densify.com/)
+
+### Price Data
+
+- [InfraRabbit](https://infrarabbit.com) - Daily, dated list prices of VPS plans, GPU instances and LLM APIs, read from each provider's own price page, with every price change on record. Free under CC BY 4.0.
 
 ## Job Postings
 

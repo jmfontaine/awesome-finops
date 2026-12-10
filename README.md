@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [OptimizeMyCosts](https://github.com/kaanthealien/optimizemycosts) - Offline, local-first AWS cost estimation for Terraform and Terragrunt with PR cost diffs and no AWS credentials required.
 
 ### Commercial Tools
 

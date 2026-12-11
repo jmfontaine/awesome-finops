@@ -50,6 +50,7 @@
 
 ### Open Source Tools
 
+- [77eggs Pricing Packs](https://github.com/77eggsdotcom/pricing-packs) - MIT-licensed declarative cloud, AI, and SaaS vendor pricing packs with 40-digit decimal conformance fixtures, a Node CLI/SDK, and browser calculators.
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
 
 ### Commercial Tools

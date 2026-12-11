@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [LLM Token Cost Benchmark](https://github.com/toxicdreamsnederland/llm-token-cost-benchmark) - Deterministic LLM token spend calculator CLI and atomic PostgreSQL / Supabase credit-cap DDL starter.
 
 ### Commercial Tools
 

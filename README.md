@@ -58,6 +58,7 @@
 - [CloudCheckr](https://www.cloudhealthtech.com/)
 - [CloudHealth](https://www.cloudhealthtech.com/)
 - [Densify](https://www.densify.com/)
+- [QuorumProof AWS RDS Extended Support Calculator](https://quorumproof.com/tools/rds-sql-extended-support-calculator/) - Free browser pricing calculator estimating annual AWS RDS Extended Support costs across regions, standbys, and read replicas.
 
 ## Job Postings
 

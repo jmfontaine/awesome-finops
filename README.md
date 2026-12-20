@@ -58,6 +58,7 @@
 - [CloudCheckr](https://www.cloudhealthtech.com/)
 - [CloudHealth](https://www.cloudhealthtech.com/)
 - [Densify](https://www.densify.com/)
+- [Varcio Platform](https://varcio.com/platform) - Multi-cloud management and FinOps platform for AWS, Azure, Google Cloud, OCI, and Kubernetes, with AI token and GPU cost tracking.
 
 ## Job Postings
 

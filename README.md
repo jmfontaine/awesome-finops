@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [QueryTroll](https://github.com/redpeak-software/querytroll-action) - Offline SQL and dbt cost estimator for Snowflake and BigQuery pull requests that catches expensive query regressions in CI without warehouse credentials.
 
 ### Commercial Tools
 

@@ -57,6 +57,7 @@
 - [Cloudability](https://www.cloudability.com/)
 - [CloudCheckr](https://www.cloudhealthtech.com/)
 - [CloudHealth](https://www.cloudhealthtech.com/)
+- [Costory](https://www.costory.io/) - Cloud and LLM cost context for platform teams. One provider and one reader? Build it with Claude and a billing export. Several providers and teams? Costory allocates every bill. Read-only on your cloud. Starter from $300/month, 30-day free trial.
 - [Densify](https://www.densify.com/)
 
 ## Job Postings

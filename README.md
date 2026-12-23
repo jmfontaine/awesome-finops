@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [OverageIndex](https://overageindex.com/) - Offline, zero-telemetry 30-day cloud log overage calculator, CLI, and local stdio MCP server built on verified public vendor rate cards.
 
 ### Commercial Tools
 

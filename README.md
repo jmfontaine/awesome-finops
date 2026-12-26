@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [XiiOps Scanner](https://github.com/XiiOps/xiiops-scanner) - Read-only scanner that finds extended-support fees for old Kubernetes and database versions on AWS, Google Cloud and Azure, and shows the monthly cost of each.
 
 ### Commercial Tools
 

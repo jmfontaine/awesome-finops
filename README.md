@@ -50,6 +50,7 @@
 
 ### Open Source Tools
 
+- [ApiBurnRate](https://apiburnrate.com/) - Open-data AI API & cloud compute FinOps calculators (LLM token burn, prompt caching, 50% Batch API, AI agent ROI, RAG TCO, and GPU rental break-even) with a CC0-1.0 JSON pricing ledger and CLI ([GitHub](https://github.com/AgenticLabs-Ltd/llm-api-pricing)).
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
 
 ### Commercial Tools

@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [ComputeCalc Live](https://computecalc.dev/live) - Daily verified cloud GPU and LLM API pricing tracker with open CSV/JSON feeds and an MCP server.
 
 ### Commercial Tools
 

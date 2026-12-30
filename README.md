@@ -29,6 +29,7 @@
 ### Articles
 
 - [Understanding Data Transfer in AWS](https://www.lastweekinaws.com/blog/understanding-data-transfer-in-aws/) - Make sense of the complex world of data transfer cost in AWS.
+- [Self-Hosting LLMs vs. OpenAI & Anthropic API Break-Even Math](https://opshubs.space/self-hosting-llms-vs-openai-anthropic-api-break-even-math-2026/) - Practical FinOps cost modeling comparing frontier LLM API spend against 24/7 dedicated and serverless cloud GPUs.
 
 ### Books
 

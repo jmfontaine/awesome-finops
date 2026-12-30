@@ -50,6 +50,7 @@
 
 ### Open Source Tools
 
+- [aws-finops-guard](https://github.com/gabhack/aws-finops-guard) - Zero-dependency Python CLI, GitHub Action, and local MCP server for auditing AWS infrastructure and LLM token waste from read-only snapshots with Terraform HCL remediation.
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
 
 ### Commercial Tools

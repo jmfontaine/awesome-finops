@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [FastGPU Cloud GPU Prices & Migration TCO CLI](https://github.com/founden-bot/fastgpu-cloud-gpu-prices) - Open CC BY 4.0 daily GPU cloud price fixings and zero-dependency Python TCO CLI comparing 90-day compute and outbound egress across AWS, GCP, Azure, and 65+ independent GPU clouds ([live web planner](https://fastgpu.co/q1-gpu-migration)).
 
 ### Commercial Tools
 

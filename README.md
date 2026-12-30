@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [TrackDealSignal SaaS Renewal Benchmarks](https://github.com/shixinquanwpx-design/trackdealsignal-saas-renewal-benchmarks) - Open CC BY 4.0 dataset of 200+ B2B SaaS auto-renewal written notice windows (Zenodo DOI: `10.5281/zenodo.25711518`) with a read-only [MCP server](https://github.com/shixinquanwpx-design/trackdealsignal-mcp).
 
 ### Commercial Tools
 

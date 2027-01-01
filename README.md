@@ -51,6 +51,7 @@
 ### Open Source Tools
 
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for policy definition and enforcement, with metrics, structured outputs and detailed reporting for clouds infrastructure.
+- [VPS Runway](https://github.com/igorphilippov12/vps-runway) - Forecasts the first VPS renewal a prepaid balance cannot cover after daily hosting costs.
 
 ### Commercial Tools
 
